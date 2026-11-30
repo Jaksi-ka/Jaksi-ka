@@ -56,18 +56,28 @@ I'm **Jaksika Sivakumar**, an aspiring AI and Data Science professional passiona
 
 </div>
 
+
 ## 📈 Contribution Activity
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Jaksi-ka&theme=github-dark)](https://github.com/Jaksi-ka)
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Jaksi-ka&bg_color=0D1117&color=38BDF8&line=2563EB&point=00FFFF&area=true&hide_border=true" width="100%" alt="Contribution Activity"/>
+
+</div>
+
 
 ## 🤝 Connect With Me
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Jaksi--ka-181717?style=for-the-badge&logo=github)](https://github.com/Jaksi-ka)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Jaksi--ka-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jaksi-ka)
+
 
 **Turning data into intelligence.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0891B2&height=100&section=footer" width="100%"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:001B79,100:00BFFF&height=120&section=footer" width="100%"/>
+
 
 </div>
