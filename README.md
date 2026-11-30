@@ -1,11 +1,13 @@
 
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0891B2&height=200&section=header&text=Jaksika%20Sivakumar&fontSize=35&fontColor=FFFFFF" width="100%" />type=waving&color=0:0D1117,100:0891B2&height=220&section=header&text=Jaksika%20Sivakumar&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=AI%20%26%20Data%20Science%20Enthusiast&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020B35,50:1246BD,100:00BFFF&height=230&section=header&text=Jaksika%20Sivakumar&fontSize=42&fontColor=FFFFFF&fontAlignY=35&desc=AI%20%26%20Data%20Science%20Enthusiast&descSize=20&descAlignY=55" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=435&lines=AI+%26+Data+Science+Enthusiast;Python+%7C+Machine+Learning+%7C+NLP;Turning+Data+into+Intelligence)](https://git.io/typing-svg)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=Artificial+Intelligence+%26+Data+Science;Python+%7C+Machine+Learning+%7C+NLP;Turning+Data+Into+Intelligence"/>
 
 </div>
+
 
 ## 👩‍💻 About Me
 
@@ -53,7 +55,7 @@ I'm **Jaksika Sivakumar**, an aspiring AI and Data Science professional passiona
 
 ## 📈 Contribution Activity
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Jaksi-ka&theme=tokyo-night&hide_border=true)](https://github.com/Jaksi-ka)
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Jaksi-ka&theme=github-dark)](https://github.com/Jaksi-ka)
 
 ## 🤝 Connect With Me
 
