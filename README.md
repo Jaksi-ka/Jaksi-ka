@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="./banner.png" width="100%" alt="Jaksika Sivakumar - AI and Data Science"/>
+<img src="./banner.png.png" width="100%" alt="Jaksika Sivakumar - AI and Data Science"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=Artificial+Intelligence+%26+Data+Science;Python+%7C+Machine+Learning+%7C+NLP;Turning+Data+Into+Intelligence"/>
 
