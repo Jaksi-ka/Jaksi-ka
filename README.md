@@ -61,7 +61,7 @@ I'm **Jaksika Sivakumar**, an aspiring AI and Data Science professional passiona
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Jaksi-ka&bg_color=0D1117&color=38BDF8&line=2563EB&point=00FFFF&area=true&hide_border=true" width="100%" alt="Contribution Activity"/>
+[![View Contributions](https://img.shields.io/badge/View_My_Contributions-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jaksi-ka#contribution-graph)
 
 </div>
 
