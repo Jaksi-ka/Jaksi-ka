@@ -1,12 +1,15 @@
 
 
+
 <div align="center">
 
-<img src="./banner.png" width="100%" alt="Jaksika Sivakumar"type=waving&color=0:020B35,50:1246BD,100:00BFFF&height=230&section=header&text=Jaksika%20Sivakumar&fontSize=42&fontColor=FFFFFF&fontAlignY=35&desc=AI%20%26%20Data%20Science%20Enthusiast&descSize=20&descAlignY=55" width="100%"/>
+<img src="./banner.png" width="100%" alt="Jaksika Sivakumar - AI and Data Science"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=Artificial+Intelligence+%26+Data+Science;Python+%7C+Machine+Learning+%7C+NLP;Turning+Data+Into+Intelligence"/>
 
 </div>
+
+
 
 
 ## 👩‍💻 About Me
